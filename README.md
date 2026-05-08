@@ -368,7 +368,7 @@ Distribuído sob a licença MIT. Veja [`LICENSE`](LICENSE) para mais informaçõ
 
 <div align="center">
 
-Feito com 💜 por [**seu-usuario**](https://github.com/vetezindev)
+Feito com 💜 por [**vetezindev**](https://github.com/vetezindev)
 
 ⭐ Se esse projeto te ajudou, deixa uma estrela!
 
