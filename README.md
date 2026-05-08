@@ -1,4 +1,4 @@
-<div align="center">
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4dc36e09-56ae-4c6b-bfa5-69e53e7bbfbb" /><div align="center">
 
 <br />
 
@@ -37,11 +37,8 @@
 > _Adicione aqui screenshots ou um GIF do seu dashboard_
 
 ```
-┌──────────────────────────────────────────────┐
-│                                              │
-│   [ Screenshot do Dashboard aqui ]          │
-│                                              │
-└──────────────────────────────────────────────┘
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2f16ad93-c97a-4c61-aa2b-e8dcab40aeb0" />
+
 ```
 
 ---
